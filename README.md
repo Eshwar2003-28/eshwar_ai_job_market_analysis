@@ -70,10 +70,10 @@ ai-job-market-analysis/
 ## 📊 Dashboard Preview
 
 **Executive Summary**
-![Executive Summary](./screenshots/executive_summary.png)
+![Executive Summary]("C:\Users\nanda\OneDrive\Pictures\Screenshots\executive_summary.png.png")
 
 **Deep Dive**
-![Deep Dive](./screenshots/deep_dive.png)
+![Deep Dive]("C:\Users\nanda\OneDrive\Pictures\Screenshots\deep_dive.png.png")
 
 ---
 
